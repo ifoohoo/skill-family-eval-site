@@ -1,0 +1,23 @@
+{
+  "sha256": "545e0c05f0f7b20b2046b9397151ab687f542dbe0ded7bd863cffadf49e4d3a3",
+  "files": [
+    ".nojekyll",
+    "assets/mark.svg",
+    "assets/search-index.json",
+    "assets/site.js",
+    "assets/theme.css",
+    "cli-and-scorecard.html",
+    "index.html",
+    "quickstart.html"
+  ],
+  "digests": {
+    "index.html": "723dd262a55913e834ed876d6e5b2a1cfb57bc7cf3c1548bcbf3111388023907",
+    "quickstart.html": "265061a5b9b3c7fd72162bdd71d51fa23b896c35882fd66bfb1128f3dabf4b80",
+    "cli-and-scorecard.html": "f877453a77d206fe30b60ecf872955adf8bd50bc691f728574cd01e1df3a247c",
+    "assets/theme.css": "5971a6b2217e373c1c5bbda73e31fe57a55e9c011e434bd9dd364875100e50ac",
+    "assets/site.js": "bc31e30cf5b4c7738d4b9d87d587fa17348c7bf3572736a8311fe73586ed6308",
+    "assets/mark.svg": "90accb38dbfe1304720da596d25dca43dd7013983eefaebe4b79b19a60c70cd3",
+    "assets/search-index.json": "a27b75cebdd25531237e600deac22401b86613ba93bf0fcd5b3f9b29f87956c7",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
