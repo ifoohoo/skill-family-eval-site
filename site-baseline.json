@@ -1,5 +1,5 @@
 {
-  "sha256": "0be0f588f2bd590b88e1acf5edd6a5df08d77c059f8154a9e605ac51052516c9",
+  "sha256": "0d631999f21e03a17f2c6f164552ad1c31993e8a3d27ce326725e3b8dc7ab24b",
   "files": [
     ".nojekyll",
     "assets/mark.svg",
@@ -11,13 +11,13 @@
     "quickstart.html"
   ],
   "digests": {
-    "index.html": "3565403ac14b707ffec0cdf333544418363e6ef8956d196f1cdee54bda5da4e9",
-    "quickstart.html": "05426e44eb6f997962eb42f4de15799e88bec8c4c7975af79b13804e136176a6",
-    "cli-and-scorecard.html": "f0791dedcd9132e2573f1e17439bba076421aa27246ef8160079993aaaab41f6",
+    "index.html": "49e8e44dba0b328dcc6bfd0d3196a18f951ce72543ec5d2767fa013397e07717",
+    "quickstart.html": "50eac99303d37cb2b044a96ba4d9c6b75bcd7348a4faea495d66c4ff4d3bbfb0",
+    "cli-and-scorecard.html": "cfe8ff41d950e22e663d0cb6d716f456970c17839910cfe923fc904b851a0317",
     "assets/theme.css": "5971a6b2217e373c1c5bbda73e31fe57a55e9c011e434bd9dd364875100e50ac",
     "assets/site.js": "bc31e30cf5b4c7738d4b9d87d587fa17348c7bf3572736a8311fe73586ed6308",
     "assets/mark.svg": "90accb38dbfe1304720da596d25dca43dd7013983eefaebe4b79b19a60c70cd3",
-    "assets/search-index.json": "d556b0b93d7e13be163cef9cc0a37d7ab6c7c206ae8db1c7af9fc02bcfc3e01e",
+    "assets/search-index.json": "543539a662ca3026de8b0dc64e2bd684981fe60eeb6266849ca65fcbe8078f3e",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
 }
